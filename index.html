@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VSW TWISTED CRAFT BLOOMS | Fuzzy Wire Bouquets</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: #fff8fa;
+      color: #2b2d42;
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #ffffff;
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 800;
+      color: #c2255c;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover { color: #c2255c; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #ffe3ec 0%, #ffc9de 100%);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      color: #86163c;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #555;
+      max-width: 550px;
+      margin: 0 auto 20px;
+    }
+
+    .btn {
+      background: #c2255c;
+      color: white;
+      padding: 12px 26px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h2.section-title {
+      text-align: center;
+      font-size: 28px;
+      color: #c2255c;
+      margin-bottom: 8px;
+    }
+
+    p.section-sub {
+      text-align: center;
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 15px;
+    }
+
+    /* PRODUCT GALLERY */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-bottom: 50px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      background: #eee;
+    }
+
+    .card h3 {
+      margin: 15px 10px 5px;
+      font-size: 18px;
+    }
+
+    .price {
+      color: #c2255c;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    /* GOOGLE FORM CONTAINER */
+    .gform-box {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .gform-box iframe {
+      width: 100%;
+      max-width: 700px;
+      height: 650px;
+      border: none;
+    }
+
+    footer {
+      background: #2b2d42;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#" class="brand">VSM TWISTED CRAFT BLOOMS</a>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#order">Order Form</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Handcrafted Fuzzy Wire Bouquets</h1>
+    <p>Everlasting blooms made with love. Browse our designs below and place your order online!</p>
+    <a href="#products" class="btn">See Bouquets</a>
+  </section>
+
+  <div class="container">
+
+    <!-- PRODUCTS -->
+    <section id="products">
+      <h2 class="section-title">Our Bouquets</h2>
+      <p class="section-sub">Choose your favorite design before filling out the order form below</p>
+
+      <div class="product-grid">
+        <div class="card">
+          <img src="product2.jpg" alt=" Bouquet">
+          <h3>3-Stem Flower Bouquet</h4>
+          <div class="price">₱300.00</div>
+          <a href="#order" class="btn">Order Now</a>
+        </div>
+
+<div class="card">
+          <img src="product8.jpg" alt="Rose Bouquet">
+          <h3>3-Stem Rose Bouquet</h3>
+          <div class="price">₱300.00</div>
+          <a href="#order" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+          <img src="product9.jpg" alt="Tulips Bouquet">
+          <h3>1-Stem Tulips Bouquet</h3>
+          <div class="price">₱50.00</div>
+          <a href="#order" class="btn">Order Now</a>
+        </div>
+
+  <div class="card">
+          <img src="product10.jpg" alt="Lilly Bouquet">
+          <h3>1-Stem Lily Bouquet</h3>
+          <div class="price">₱80.00</div>
+          <a href="#order" class="btn">Order Now</a>
+        </div>
+
+        <div class="card">
+          <img src="product5.jpg" alt="Assorted Bouquet">
+          <h3>Assorted Flower Bouquet</h-auto>
+          <div class="price">₱500.00</div>
+          <a href="#order" class="btn">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBEDDED ORDER GOOGLE FORM -->
+    <section id="order">
+      <h2 class="section-title">Place Your Order</h2>
+      <p class="section-sub">Fill out our official order form below</p>
+      
+      <div class="gform-box">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeWDhy_IwRsI3GS2VXEzDNcYoJDMu9En3hi7T2UZ6Dp-OMZoA/viewform?embedded=true" width="640" height="1363" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+      </div>
+    </section>
+
+    <!-- EMBEDDED FEEDBACK GOOGLE FORM -->
+    <section id="feedback">
+      <h2 class="section-title">Customer Feedback</h2>
+      <p class="section-sub">Already received your bouquet? Rate your experience!</p>
+      
+      <div class="gform-box">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdDrxi9mIR0hZK4tdjETNzfcLv_1u1af8HWF1DHTYmewuo01Q/viewform?embedded=true" width="640" height="1299" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    VSW TWISTED CRAFT BLOOMS &bull; Handmade Fuzzy Wire Bouquets
+  </footer>
+
+</body>
+</html>
